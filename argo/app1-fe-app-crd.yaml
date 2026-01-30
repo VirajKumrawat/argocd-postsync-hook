@@ -4,7 +4,7 @@ metadata:
   name: app1-fe-app
   namespace: argocd
 spec:
-  project: app1-project
+  project: default
   source:
     repoURL: https://github.com/VirajKumrawat/argocd-postsync-hook.git
     targetRevision: main
@@ -12,7 +12,4 @@ spec:
   destination:
     server: https://kubernetes.default.svc
     namespace: app1-ns
-  syncPolicy:
-    automated:
-      prune: true
-      selfHeal: true
+  
